@@ -1,0 +1,40 @@
+:root {
+  color-scheme: light;
+  font-family: system-ui, sans-serif;
+  background: #f4f7f5;
+  color: #142820;
+}
+body {
+  margin: 0;
+  border-top: 6px solid #176548;
+}
+main {
+  width: min(42rem, calc(100% - 3rem));
+  margin: clamp(3rem, 10vw, 7rem) auto;
+  line-height: 1.7;
+}
+h1, h2 {
+  line-height: 1.15;
+  letter-spacing: -.025em;
+}
+h1 {
+  font-size: clamp(2.5rem, 8vw, 4.5rem);
+  margin: .65em 0 .45em;
+}
+h2 {
+  margin: 1.8em 0 .65em;
+}
+.intro {
+  font-size: 1.25rem;
+}
+.date {
+  color: #475a50;
+}
+a {
+  color: #075e41;
+  text-underline-offset: .22em;
+}
+a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+}
